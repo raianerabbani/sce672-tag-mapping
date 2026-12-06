@@ -83,7 +83,7 @@ def plot_tag_ellipses(D: float, y2: float, y3: float, P: np.ndarray,
 
     if all_trials:
         for k, (x_t, P_t) in enumerate(all_trials):
-            lbl_e = "Trial estimates (T1–T5)" if k == 0 else None
+            lbl_e = "Trial estimates (T1-T5)" if k == 0 else None
             ax.plot([x_t[0], x_t[0], x_t[0]], [0.0, x_t[2], x_t[3]],
                     "o", color="#1F4E79", ms=4.5, alpha=0.85, label=lbl_e)
             for idx in (2, 3):
