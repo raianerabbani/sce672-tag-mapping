@@ -1,0 +1,25 @@
+camera:
+  alpha_px: 688.63      # focal length at 1280 px width (Phase 3 tape calibration)
+  alpha_log_px: 808.0   # focal length active when trials were logged
+  width_px: 1280
+
+tags:
+  dictionary: DICT_APRILTAG_36h11
+  ids: [1, 2, 3]        # 1 = centre, 2 = left (+y), 3 = right (-y)
+  size_m: 0.078
+
+range:
+  method: manual_ruler
+  delta_x_m: 0.1876     # front bumper ahead of camera (Phase 3 calibration)
+
+noise:
+  sigma_rel_rad: 0.004107   # sqrt(2) / (688.63 / 2) floor at 640x360
+  sigma_r_m: 0.015          # manual ruler and start-pose alignment
+  sigma_s_m: 0.01906        # RMS of 3 straight-drive calibration runs
+
+motion:
+  v_cruise_mps: 0.25
+  v_min_mps: 0.08
+  brake_lead_m: 0.015
+  burst_frames: 30
+  settled_frames: 15
